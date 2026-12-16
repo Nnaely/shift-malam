@@ -1,4 +1,3 @@
-# catatan nakata
+# catatan aku
 
-bagian aku nanti dikerjain di branch ini.
-level sama asetnya nyusul, yang penting kerangkanya dulu beres.
+branch ini buat bagian aku. level sama asetnya nyusul, kerangkanya dulu aja.
